@@ -1,0 +1,380 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #fcfcfc;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 120px;
+    background: #fff;
+}
+
+.navbar .Nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 250px;
+    text-align: center;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #444;
+    font-weight: 500;
+}
+
+.banner {
+    position: relative;
+    min-height: 100vh;
+    background: url("./hero-bg.png") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-align: center;
+}
+
+/* Dark overlay */
+.banner-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(8, 24, 38, 0.85);
+}
+
+/* Content */
+.banner-content {
+    position: relative;
+    max-width: 850px;
+    padding: 20px;
+    z-index: 2;
+}
+
+/* Badge */
+.badge {
+    display: inline-block;
+    background: #ffffff;
+    color: #2f8f5b;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+/* Heading */
+.banner-content h1 {
+    font-size: 52px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.banner-content h1 span {
+    color: #3fa46a;
+}
+
+/* Paragraph */
+.banner-content p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #cfd8df;
+    max-width: 700px;
+    margin: 0 auto 35px;
+}
+
+/* Buttons */
+.banner-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 14px 22px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Primary */
+.btn.primary {
+    background: #3fa46a;
+    color: #fff;
+}
+
+.btn.primary:hover {
+    background: #348b5a;
+}
+
+/* Secondary */
+.btn.secondary {
+    background: transparent;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+}
+
+.btn.secondary:hover {
+    background: rgba(255,255,255,0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+}
+
+.notes {
+    padding: 80px 6%;
+    text-align: center;
+    gap: 16;
+    margin: 0 auto;
+}
+
+/* Header */
+.notes-header h1 {
+    font-size: 48px;
+    color: #001931;
+    font-style: bold;
+    font-weight: 700;
+    line-height: 58px;
+    text-align: center;
+    text-transform: capitalize;
+}
+
+.notes-header p {
+    font-size: 16px;
+    color: #627382;
+    font-weight: 400;
+    line-height: 20px;
+    font-style: normal;
+    text-align: center;
+}
+
+/* Cards */
+.notes-cards {
+   max-width: 1140px;
+    display: flex;
+    gap: 15px;
+    padding-top: 30px;
+    box-shadow: 0 6px 50px 0 color #000000;
+    justify-content: space-around;
+    margin: 0 auto;
+}
+
+/* Card */
+.card {
+    background: #ffffff;
+    color: #0b2a4a;
+    padding: 40px 25px;
+    border-radius: 14px;
+    box-shadow: 0 0 0 1px #ddd;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+/* Icon */
+.icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 20px;
+    background: #ff5b5b;
+    color: #fff;
+    font-size: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+/* Text */
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #6b7280;
+    line-height: 1.6;
+}
+
+/* Second Brain Section */
+.second-brain {
+    display: flex;
+    padding: 80px 8%;
+    align-items: center;
+    gap: 60px;
+    padding: 120px;
+}
+
+.image-side img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.content-side span {
+    color: #469165;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 16px;
+    margin-bottom: 16px;
+    margin-left: 50px;
+    text-transform: uppercase;
+}
+
+.content-side h2 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #001931;
+    margin-top: 16px;
+    font-family: 'Inter', sans-serif;
+    margin-bottom: 16px;
+    margin-left: 50px;
+    text-align: left;
+    text-transform: capitalize;
+}
+
+.content-side p {
+    font-size: 16px;
+    color: #627382;
+    line-height: 20px;
+    margin-bottom: 24px;
+    margin-left: 50px;
+    font-weight: 400;
+}
+
+.list-style {
+    list-style: none;
+    padding: 0;
+}
+
+.list-style li {
+   font-size: 18px;
+    color: #555;
+    margin-bottom: 10px;
+    padding-left: 25px;
+    position: relative;
+    margin-left: 50px;
+}
+
+.list-style li:before{
+    content: "✔";
+    color: #16a34a;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.early-access {
+    background: #F7F6F2;
+    padding: 40px 8%;
+    max-width: 1360px;
+    text-align: center;
+    align-items: center;
+    gap:24;
+    margin-left: 120px;
+    margin-right: 120px;
+}
+
+.cta-wrapper {
+    margin: 30px 0;
+}
+
+.bottom-notes {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* CSS Styles for Footer */
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Footer Style */
+.footer {
+  background-color: #222; /* Dark background for contrast */
+  padding: 20px 10px;
+  text-align: center;
+  color: #fff; /* White text for readability */
+  font-family: 'Arial', sans-serif;
+}
+
+/* Footer Content Styling */
+.footer-content {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.footer-content logo{
+    align-items: flex-start;
+    gap: 16;
+
+}
+
+/* Heading Style */
+h2 {
+  margin-bottom: 10px;
+  font-size: 1.8em;
+}
+
+/* Social Links List */
+.social-icons {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+/* Individual Social Icon Styles */
+.social-icons li {
+  margin: 0 10px;
+}
+
+/* Link Styles */
+.social-icons a {
+  color: #fff;
+  font-size: 1.5em;
+  transition: color 0.3s;
+}
+
+/* Hover Effect for Icons */
+.social-icons a:hover {
+  color: #00aced; /* A bright color for hover effect */
+}
