@@ -67,14 +67,25 @@ body {
 
 /* Badge */
 .badge {
-    display: inline-block;
+    display: inline-flex;
     background: #ffffff;
-    color: #2f8f5b;
-    padding: 6px 1px;
-    border-radius: 35px;
+    color: #2D8A5B;
+    padding: 5px 15px;
+    border-radius: 50px;
     font-size: 14px;
-    font-weight: 600;
-    margin-bottom: 25px;
+    font-weight: 500;
+    gap: 8px;
+    margin-bottom: 16px;
+    
+}
+
+.dot {
+    height: 10px;
+    width: 10px;
+    background-color: #2D8A5B;
+    border-radius: 50%;
+    display: inline-block;
+    box-shadow: 0 0 0 4px rgba(45, 138, 91, 0.2);
 }
 
 /* Heading */
@@ -277,7 +288,19 @@ body {
 
 .list-style {
     list-style: none;
-    padding: 0;
+    margin-top: 30px;
+}
+
+.list-style li {
+    margin-bottom: 10px;
+    color: #001931;
+    gap: 20px;
+    font-family: 'Inter', sans-serif;
+}
+
+.list-style {
+    color: #10b981;
+    margin-right: 10px;
 }
 
 .list-style li {
@@ -308,6 +331,7 @@ body {
     gap:24;
     margin-left: 120px;
     margin-right: 120px;
+    margin-bottom: 120px;
 }
 
 .cta-wrapper {
@@ -377,4 +401,10 @@ body {
 
 .social-icons a:hover {
   color: #00aced;
+}
+
+hr {
+    margin: 25px;
+    border-top: 1px solid #E5E7EB;
+    margin-top: 80px;
 }
